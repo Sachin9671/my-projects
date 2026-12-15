@@ -1,0 +1,50 @@
+{
+  "repository": "Sachin9671/my-projects",
+  "projects": [
+    {
+      "name": "BusGo",
+      "slug": "bus-go",
+      "path": "src/bus-go",
+      "type": "vite-react",
+      "entry": "src/bus-go/index.html",
+      "demoUrl": "https://sachin9671.github.io/my-projects/bus-go/",
+      "techStack": ["React 18", "Vite", "Tailwind CSS", "Framer Motion"]
+    },
+    {
+      "name": "PTU Sports Club",
+      "slug": "sports-club",
+      "path": "src/sports-club",
+      "type": "static-html",
+      "entry": "src/sports-club/index.html",
+      "demoUrl": "https://sachin9671.github.io/my-projects/sports-club/",
+      "techStack": ["HTML5", "CSS3", "JavaScript", "localStorage"]
+    },
+    {
+      "name": "Netflix Login Page",
+      "slug": "netflix-login",
+      "path": "src/netflix-login",
+      "type": "static-html",
+      "entry": "src/netflix-login/index.html",
+      "demoUrl": "https://sachin9671.github.io/my-projects/netflix-login/",
+      "techStack": ["HTML5", "CSS3"]
+    },
+    {
+      "name": "Calculator",
+      "slug": "calculator",
+      "path": "src/calculator",
+      "type": "static-html",
+      "entry": "src/calculator/index.html",
+      "demoUrl": "https://sachin9671.github.io/my-projects/calculator/",
+      "techStack": ["HTML5", "CSS3", "JavaScript"]
+    },
+    {
+      "name": "Nio - AI Assistant",
+      "slug": "nio-ai",
+      "path": "src/nio-ai",
+      "type": "static-html",
+      "entry": "src/nio-ai/index.html",
+      "demoUrl": "https://sachin9671.github.io/my-projects/nio-ai/",
+      "techStack": ["HTML5", "CSS3", "JavaScript", "Canvas"]
+    }
+  ]
+}

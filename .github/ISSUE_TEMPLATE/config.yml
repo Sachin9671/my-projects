@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Project Documentation
+    url: https://github.com/Sachin9671/my-projects/tree/main/docs
+    about: Read architecture, project guides, and deployment documentation before opening an issue.

@@ -1,0 +1,60 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install and build BusGo
+        working-directory: src/bus-go
+        run: |
+          npm install
+          npx vite build --base=/my-projects/bus-go/
+
+      - name: Stage static site output
+        run: |
+          mkdir -p _site
+          cp -r src/calculator _site/calculator
+          cp -r src/netflix-login _site/netflix-login
+          cp -r src/nio-ai _site/nio-ai
+          cp -r src/sports-club _site/sports-club
+          cp -r src/bus-go/dist _site/bus-go
+          if [ -d src/bus-go/images ]; then cp -r src/bus-go/images _site/bus-go/images; fi
+          if [ -f src/bus-go/bus-icon.svg ]; then cp src/bus-go/bus-icon.svg _site/bus-go/bus-icon.svg; fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
