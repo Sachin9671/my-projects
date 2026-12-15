@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Documentation Hub - Sachin9671/my-projects">
+  <defs>
+    <linearGradient id="docsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+    <radialGradient id="docsGlow" cx="82%" cy="25%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="docsBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <pattern id="docsGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="216" rx="18" fill="url(#docsBg)" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5" />
+  <rect x="2" y="2" width="1196" height="216" rx="18" fill="url(#docsGrid)" />
+  <rect x="2" y="2" width="1196" height="216" rx="18" fill="url(#docsGlow)" />
+
+  <rect x="48" y="34" width="72" height="4" rx="2" fill="url(#docsBar)" />
+  <text x="48" y="64" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600">DOCS / SACHIN9671 / MY-PROJECTS</text>
+  <text x="48" y="116" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.6">Documentation Hub</text>
+  <text x="48" y="152" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17">Architecture blueprints, project walkthroughs, local setup, and CI/CD deployment guides.</text>
+
+  <g transform="translate(880, 44)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">
+    <rect x="0" y="0" width="272" height="132" rx="12" fill="#0B1220" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.8" stroke-width="1" />
+    <text x="20" y="34" fill="#38BDF8">ARCHITECTURE.md</text>
+    <text x="20" y="62" fill="#818CF8">PROJECTS.md</text>
+    <text x="20" y="90" fill="#34D399">DEPLOYMENT.md</text>
+    <text x="20" y="114" fill="#64748B">5 projects · 2 workflows</text>
+  </g>
+</svg>
