@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-label="Visual Bento Preview of the Five Showcase Applications">
+  <defs>
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="busgoGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C4A6E" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="sportsGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#431407" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="nioGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="netflixGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4C0519" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="calcGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="406" rx="20" fill="url(#canvasBg)" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5" />
+
+  <!-- Card 1: BusGo Flagship (Left tall Bento) -->
+  <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="460" height="362" rx="16" fill="url(#busgoGlow)" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect x="22" y="22" width="110" height="24" rx="12" fill="#0EA5E9" fill-opacity="0.2" stroke="#38BDF8" stroke-opacity="0.5" />
+    <text x="36" y="38" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">FLAGSHIP SPA</text>
+    <text x="22" y="76" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="800">BusGo Booking Platform</text>
+    <text x="22" y="100" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13">React 18 · Vite · Tailwind CSS · Framer Motion</text>
+
+    <!-- Mockup inner UI -->
+    <rect x="22" y="122" width="416" height="216" rx="12" fill="#070B14" fill-opacity="0.88" stroke="#1E293B" />
+    <!-- Search strip -->
+    <rect x="38" y="138" width="384" height="36" rx="8" fill="#0F172A" stroke="#334155" />
+    <text x="52" y="161" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="12">Delhi to Chandigarh</text>
+    <rect x="336" y="144" width="78" height="24" rx="6" fill="#0EA5E9" />
+    <text x="352" y="160" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Search</text>
+
+    <!-- Route card & berth mini grid -->
+    <rect x="38" y="188" width="236" height="132" rx="10" fill="#0F172A" stroke="#1E293B" />
+    <text x="52" y="212" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Volvo Multi-Axle AC</text>
+    <text x="52" y="232" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="12">Rs. 650 · 165+ Routes</text>
+    <rect x="52" y="248" width="96" height="22" rx="6" fill="#1E293B" />
+    <text x="62" y="263" fill="#93C5FD" font-family="ui-monospace, Consolas, monospace" font-size="10">QR E-Ticket</text>
+    <rect x="156" y="248" width="102" height="22" rx="6" fill="#1E293B" />
+    <text x="166" y="263" fill="#A7F3D0" font-family="ui-monospace, Consolas, monospace" font-size="10">Live Track</text>
+    <rect x="52" y="280" width="206" height="24" rx="6" fill="#0284C7" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.35" />
+    <text x="64" y="296" fill="#BAE6FD" font-family="ui-monospace, Consolas, monospace" font-size="11">basename={BASE_URL} Ready</text>
+
+    <!-- Seat map panel -->
+    <rect x="286" y="188" width="136" height="132" rx="10" fill="#0F172A" stroke="#1E293B" />
+    <text x="300" y="210" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="11">BERTH MAP</text>
+    <g transform="translate(302, 224)">
+      <rect x="0" y="0" width="22" height="16" rx="4" fill="#1E293B" stroke="#475569" />
+      <rect x="30" y="0" width="22" height="16" rx="4" fill="#0EA5E9" />
+      <rect x="66" y="0" width="22" height="16" rx="4" fill="#1E293B" stroke="#475569" />
+      <rect x="0" y="24" width="22" height="16" rx="4" fill="#0EA5E9" />
+      <rect x="30" y="24" width="22" height="16" rx="4" fill="#1E293B" stroke="#475569" />
+      <rect x="66" y="24" width="22" height="16" rx="4" fill="#334155" />
+      <rect x="0" y="48" width="22" height="16" rx="4" fill="#1E293B" stroke="#475569" />
+      <rect x="30" y="48" width="22" height="16" rx="4" fill="#1E293B" stroke="#475569" />
+      <rect x="66" y="48" width="22" height="16" rx="4" fill="#10B981" />
+    </g>
+    <text x="300" y="308" fill="#64748B" font-family="ui-monospace, Consolas, monospace" font-size="10">UPI + Meal Add-ons</text>
+  </g>
+
+  <!-- Card 2: PTU Sports Club (Top middle) -->
+  <g transform="translate(504, 24)">
+    <rect x="0" y="0" width="328" height="172" rx="16" fill="url(#sportsGlow)" stroke="#FB923C" stroke-opacity="0.38" stroke-width="1.2" />
+    <text x="20" y="34" fill="#FDBA74" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">SRC/SPORTS-CLUB</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="800">PTU Sports Club</text>
+    <text x="20" y="88" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">Searchable portal, clickable sports &amp; Demo Fill</text>
+    <rect x="20" y="108" width="288" height="44" rx="10" fill="#070B14" fill-opacity="0.82" stroke="#334155" />
+    <circle cx="40" cy="130" r="8" fill="#FB923C" />
+    <text x="58" y="134" fill="#FFEDD5" font-family="ui-monospace, Consolas, monospace" font-size="12">6 Sports · localStorage</text>
+  </g>
+
+  <!-- Card 3: Nio AI (Top right) -->
+  <g transform="translate(852, 24)">
+    <rect x="0" y="0" width="324" height="172" rx="16" fill="url(#nioGlow)" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1.2" />
+    <text x="20" y="34" fill="#C4B5FD" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">SRC/NIO-AI</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Nio - AI Assistant</text>
+    <text x="20" y="88" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">Canvas particle mesh + prompt chips</text>
+    <rect x="20" y="108" width="284" height="44" rx="10" fill="#070B14" fill-opacity="0.82" stroke="#334155" />
+    <circle cx="40" cy="130" r="6" fill="#22D3EE" />
+    <text x="56" y="134" fill="#A5F3FC" font-family="ui-monospace, Consolas, monospace" font-size="12">Offline Demo | Flask API</text>
+  </g>
+
+  <!-- Card 4: Netflix UI (Bottom middle) -->
+  <g transform="translate(504, 214)">
+    <rect x="0" y="0" width="328" height="172" rx="16" fill="url(#netflixGlow)" stroke="#F43F5E" stroke-opacity="0.38" stroke-width="1.2" />
+    <text x="20" y="34" fill="#FDA4AF" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">SRC/NETFLIX-LOGIN</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Netflix Login UI</text>
+    <text x="20" y="88" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">Sign In / Up tabs, password toggle &amp; validation</text>
+    <rect x="20" y="108" width="288" height="44" rx="10" fill="#070B14" fill-opacity="0.82" stroke="#334155" />
+    <rect x="34" y="119" width="66" height="22" rx="6" fill="#E50914" />
+    <text x="45" y="134" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Sign In</text>
+    <text x="114" y="134" fill="#FECDD3" font-family="ui-monospace, Consolas, monospace" font-size="12">Inline SVG · Dark Mode</text>
+  </g>
+
+  <!-- Card 5: Calculator (Bottom right) -->
+  <g transform="translate(852, 214)">
+    <rect x="0" y="0" width="324" height="172" rx="16" fill="url(#calcGlow)" stroke="#34D399" stroke-opacity="0.38" stroke-width="1.2" />
+    <text x="20" y="34" fill="#6EE7B7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">SRC/CALCULATOR</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Calculator</text>
+    <text x="20" y="88" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12.5">Safe tokenizer parser + keyboard shortcuts</text>
+    <rect x="20" y="108" width="284" height="44" rx="10" fill="#070B14" fill-opacity="0.82" stroke="#334155" />
+    <text x="36" y="135" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700">42 * 8 = 336</text>
+    <text x="174" y="134" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="11">No eval()</text>
+  </g>
+</svg>

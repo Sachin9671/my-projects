@@ -1,0 +1,22 @@
+{
+  "name": "sachin9671-my-projects",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Showcase monorepo of five frontend and interactive web applications built by Sachin Yadav (Sachin9671).",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sachin9671/my-projects.git"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "serve": "npx serve src",
+    "dev:bus-go": "npm --prefix src/bus-go run dev",
+    "build:bus-go": "npm --prefix src/bus-go run build",
+    "preview:bus-go": "npm --prefix src/bus-go run preview"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Sachin Yadav",
+  "license": "MIT"
+}

@@ -37,7 +37,8 @@ npm run dev
 Registration, login, and athlete profile portal for IKGPTU Sports Club (`src/sports-club/index.html`).
 
 ### Key Features
-- Multi-screen SPA navigation (`Home`, `Register`, `Profile`, `About`, `Games`, `Contact`)
+- Multi-screen SPA navigation (`Home`, `Register`, `Profile`, `About`, `Games`, `Contact`) with active link highlight
+- Functional navbar search, clickable sport cards that preselect registration, and a **Demo Fill** helper
 - Client-side registration and authentication persisted in `localStorage` (`ptu_users`, `ptu_current`)
 - Toast notifications and responsive dark-theme layout
 
@@ -48,8 +49,8 @@ Registration, login, and athlete profile portal for IKGPTU Sports Club (`src/spo
 A responsive dark-mode sign-in UI inspired by Netflix (`src/netflix-login/index.html`).
 
 ### Key Features
-- Centered dark card with form validation for email/phone and password
-- Clean, dependency-free HTML & CSS
+- Cinematic dark sign-in card with inline SVG logo (zero external image dependencies)
+- Interactive **Sign In** / **Create Account** mode tabs, password **Show / Hide** toggle, and inline status validation
 
 ---
 
@@ -58,8 +59,9 @@ A responsive dark-mode sign-in UI inspired by Netflix (`src/netflix-login/index.
 An interactive arithmetic calculator (`src/calculator/index.html`).
 
 ### Key Features
-- Supports `+`, `-`, `*`, `/`, `%`, decimals, clear (`C`), delete (`DEL`), and equals (`=`)
-- High-contrast dark keypad with live scrollable display and error handling
+- Supports `+`, `-`, `*`, `/`, `%`, decimals, unary minus, clear (`C`), delete (`DEL`), and equals (`=`)
+- Powered by a custom two-pass arithmetic tokenizer (no `eval()`) with full keyboard shortcuts
+- High-contrast dark glassmorphism keypad with expression history and live scrollable display
 
 ---
 
@@ -68,5 +70,6 @@ An interactive arithmetic calculator (`src/calculator/index.html`).
 A futuristic AI chat interface with an animated HTML5 Canvas particle background (`src/nio-ai/index.html`).
 
 ### Key Features
-- Particle canvas animation
+- Responsive Canvas particle-mesh animation with dynamic resize handling
+- Starter prompt chips, clear-chat controls, message timestamps, and live mode pill (`Offline Demo` / `Flask Connected`)
 - Connects to a local Flask endpoint (`http://127.0.0.1:5000/ask`) when available, with built-in offline demo responses when the backend is not running

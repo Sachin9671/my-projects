@@ -39,6 +39,7 @@ jobs:
       - name: Stage static site output
         run: |
           mkdir -p _site
+          cp src/index.html _site/index.html
           cp -r src/calculator _site/calculator
           cp -r src/netflix-login _site/netflix-login
           cp -r src/nio-ai _site/nio-ai

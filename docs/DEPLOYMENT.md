@@ -31,4 +31,4 @@ npm run preview
 ## GitHub Actions CI & Pages Deployment
 
 - **CI (`.github/workflows/ci.yml`)**: Runs repository structure and UTF-8 encoding tests (`node --test tests/*.test.mjs`) and verifies that `src/bus-go` builds cleanly on every push and pull request to `main`.
-- **Pages (`.github/workflows/pages.yml`)**: Builds `src/bus-go` with `--base=/my-projects/bus-go/`, stages all 5 projects, and deploys the static bundle to GitHub Pages without committing `assets/` or `dist/` into the repository.
+- **Pages (`.github/workflows/pages.yml`)**: Builds `src/bus-go` with `--base=/my-projects/bus-go/`, copies `src/index.html` as the root Showcase Portal (`_site/index.html`), stages all 5 projects, and deploys the static bundle to GitHub Pages without committing `assets/` or `dist/` into the repository.

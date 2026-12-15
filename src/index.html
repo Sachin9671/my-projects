@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Projects — Interactive Web Showcase | Sachin9671</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0e1526;
+      --surface-2: #131d33;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --cyan: #38bdf8;
+      --indigo: #818cf8;
+      --emerald: #34d399;
+      --orange: #fb923c;
+      --rose: #f43f5e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(900px 460px at 15% -5%, rgba(56, 189, 248, 0.16), transparent 60%),
+        radial-gradient(900px 460px at 88% 8%, rgba(99, 102, 241, 0.18), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 28px 22px 64px;
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 18px;
+      background: rgba(14, 21, 38, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      backdrop-filter: blur(10px);
+      margin-bottom: 36px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.2px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cyan), var(--indigo));
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.7);
+    }
+
+    .top-links {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .top-link {
+      font-size: 13px;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      transition: 0.2s;
+    }
+
+    .top-link:hover {
+      color: var(--text);
+      border-color: var(--border);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 40px 34px;
+      border-radius: 22px;
+      border: 1px solid var(--border);
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.92), rgba(11, 17, 32, 0.96));
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+      display: grid;
+      grid-template-columns: 1.4fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 34px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 12px;
+      color: #bae6fd;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.9px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, #38bdf8, #818cf8, #f472b6);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 600px;
+      margin-bottom: 22px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      transition: transform 0.15s ease, filter 0.15s ease, border-color 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #4f46e5);
+      border-color: rgba(56, 189, 248, 0.45);
+      color: #ffffff;
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .stat-box {
+      background: rgba(7, 11, 20, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .stat-val {
+      font-size: 24px;
+      font-weight: 800;
+      color: #f8fafc;
+      letter-spacing: -0.5px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Controls */
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.4px;
+    }
+
+    .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .filter-btn:hover {
+      color: var(--text);
+    }
+
+    .filter-btn.active {
+      background: rgba(56, 189, 248, 0.16);
+      color: #e0f2fe;
+      border-color: rgba(56, 189, 248, 0.5);
+    }
+
+    /* Project Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, var(--surface), rgba(10, 15, 29, 0.96));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(148, 163, 184, 0.35);
+    }
+
+    .card.featured {
+      grid-column: span 2;
+      background:
+        radial-gradient(480px 220px at 95% 0%, rgba(56, 189, 248, 0.14), transparent 70%),
+        linear-gradient(180deg, #101a30, #0b1120);
+      border-color: rgba(56, 189, 248, 0.32);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .badge-featured {
+      color: #bae6fd;
+      background: rgba(56, 189, 248, 0.14);
+      border-color: rgba(56, 189, 248, 0.4);
+    }
+
+    .card h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    .tag {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 11px;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .card-actions .btn {
+      flex: 1;
+      padding: 9px 12px;
+      font-size: 13px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer code {
+      color: #e2e8f0;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    @media (max-width: 960px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .card.featured {
+        grid-column: span 2;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+      .card.featured {
+        grid-column: span 1;
+      }
+      .hero {
+        padding: 26px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Sachin9671 / my-projects</span>
+      </div>
+      <nav class="top-links" aria-label="Primary links">
+        <a class="top-link" href="#projects">Projects</a>
+        <a class="top-link" href="https://github.com/Sachin9671/my-projects" target="_blank" rel="noreferrer">GitHub Repo</a>
+        <a class="top-link" href="https://github.com/Sachin9671/my-projects/tree/main/docs" target="_blank" rel="noreferrer">Documentation</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-label="Showcase Overview">
+      <div>
+        <div class="pill">Live Interactive Showcase · 5 Web Apps</div>
+        <h1>Frontend &amp; Interactive <span>Web Projects</span></h1>
+        <p>
+          Explore five curated web applications built with React 18, Vite, Tailwind CSS, Canvas, and
+          zero-dependency Vanilla JavaScript—validated with automated repository tests and GitHub Actions.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./bus-go/">Launch BusGo Flagship</a>
+          <a class="btn btn-ghost" href="https://github.com/Sachin9671/my-projects" target="_blank" rel="noreferrer">View Source on GitHub</a>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val">5</div>
+          <div class="stat-label">Web Applications</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">165+</div>
+          <div class="stat-label">BusGo Routes</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">CI</div>
+          <div class="stat-label">Automated Tests &amp; Build</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">MIT</div>
+          <div class="stat-label">Open-Source License</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <h2 class="section-title">Explore Applications</h2>
+        <div class="filters" role="tablist" aria-label="Filter projects by technology">
+          <button class="filter-btn active" type="button" data-filter="all">All (5)</button>
+          <button class="filter-btn" type="button" data-filter="react">React + Vite</button>
+          <button class="filter-btn" type="button" data-filter="js">Vanilla JS</button>
+          <button class="filter-btn" type="button" data-filter="css">HTML / CSS</button>
+        </div>
+      </div>
+
+      <div class="cards" id="projectGrid">
+        <article class="card featured" data-category="react">
+          <div>
+            <div class="card-top">
+              <span class="badge badge-featured">Flagship SPA</span>
+              <span class="badge">src/bus-go</span>
+            </div>
+            <h3>BusGo — Intercity Bus Booking</h3>
+            <p>
+              Multi-page React 18 &amp; Vite booking platform featuring 165+ North India routes,
+              interactive berth seat selection, UPI checkout simulation, QR e-tickets, route maps,
+              and token-protected family live tracking.
+            </p>
+            <div class="tags">
+              <span class="tag">React 18</span>
+              <span class="tag">Vite</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Framer Motion</span>
+              <span class="tag">QRCode / jsQR</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="./bus-go/">Open BusGo</a>
+            <a class="btn btn-ghost" href="https://github.com/Sachin9671/my-projects/tree/main/src/bus-go" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="js">
+          <div>
+            <div class="card-top">
+              <span class="badge">Campus Portal</span>
+              <span class="badge">src/sports-club</span>
+            </div>
+            <h3>PTU Sports Club</h3>
+            <p>
+              Multi-screen athlete registration, search, and profile portal for IKGPTU Main Campus
+              with instant sport selection and browser <code>localStorage</code> persistence.
+            </p>
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Vanilla JS</span>
+              <span class="tag">localStorage</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="./sports-club/">Open App</a>
+            <a class="btn btn-ghost" href="https://github.com/Sachin9671/my-projects/tree/main/src/sports-club" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="js">
+          <div>
+            <div class="card-top">
+              <span class="badge">Canvas + AI UI</span>
+              <span class="badge">src/nio-ai</span>
+            </div>
+            <h3>Nio - AI Assistant</h3>
+            <p>
+              Futuristic dark chat assistant with an interactive Canvas particle mesh, prompt
+              chips, optional local Flask endpoint, and smart offline demo replies.
+            </p>
+            <div class="tags">
+              <span class="tag">HTML5 Canvas</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Vanilla JS</span>
+              <span class="tag">Flask Ready</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="./nio-ai/">Open App</a>
+            <a class="btn btn-ghost" href="https://github.com/Sachin9671/my-projects/tree/main/src/nio-ai" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="css">
+          <div>
+            <div class="card-top">
+              <span class="badge">UI Design</span>
+              <span class="badge">src/netflix-login</span>
+            </div>
+            <h3>Netflix Login Page</h3>
+            <p>
+              Cinematic dark-mode Sign In and Sign Up interface featuring inline vector branding,
+              password visibility toggle, and non-blocking inline status feedback.
+            </p>
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Responsive UI</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="./netflix-login/">Open App</a>
+            <a class="btn btn-ghost" href="https://github.com/Sachin9671/my-projects/tree/main/src/netflix-login" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="js">
+          <div>
+            <div class="card-top">
+              <span class="badge">Utility App</span>
+              <span class="badge">src/calculator</span>
+            </div>
+            <h3>Calculator</h3>
+            <p>
+              Keyboard-enabled arithmetic calculator with expression history line and a safe custom
+              math tokenizer replacing unsafe string evaluation.
+            </p>
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Safe Parser</span>
+              <span class="tag">Keyboard</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="./calculator/">Open App</a>
+            <a class="btn btn-ghost" href="https://github.com/Sachin9671/my-projects/tree/main/src/calculator" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>Built by <strong>Sachin Yadav</strong> · Validate locally with <code>npm test</code></div>
+      <div><code>npx serve src</code> · MIT Licensed</div>
+    </footer>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#projectGrid .card');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach((card) => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.classList.toggle('hidden', !match);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

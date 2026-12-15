@@ -31,8 +31,8 @@
     }
     .brand{font-weight:800;letter-spacing:.5px;font-size:26px;color:#ff8730}
     .brand span{color:#e2e6ef}
-    .nav a{color:var(--white);opacity:.85;text-decoration:none;margin:0 12px;font-size:14px}
-    .nav a:hover{opacity:1}
+    .nav a{color:var(--white);opacity:.78;text-decoration:none;margin:0 10px;font-size:14px;padding:6px 10px;border-radius:8px;transition:.2s}
+    .nav a:hover,.nav a.active{opacity:1;background:rgba(255,122,26,.14);color:#ffb37a}
     .spacer{flex:1}
     .search{display:flex;gap:10px;align-items:center}
     .search input{
@@ -72,6 +72,8 @@
     section{padding:80px 24px;max-width:1100px;margin:0 auto}
     .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
     .tile{background:var(--panel);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:18px}
+    .game-card{cursor:pointer;transition:transform .16s ease,border-color .16s ease}
+    .game-card:hover{transform:translateY(-2px);border-color:rgba(255,122,26,.45)}
 
     /* ===== AUTH SCREENS (SPA style) ===== */
     .screen{display:none}
@@ -99,15 +101,16 @@
   <!-- NAVBAR -->
   <nav class="nav">
     <div class="brand">PTU <span>Sports</span></div>
-    <a href="#" onclick="route('home')">HOME</a>
-    <a href="#" onclick="route('about')">ABOUT</a>
-    <a href="#" onclick="route('games')">GAMES</a>
-    <a href="#" onclick="route('contact')">CONTACT</a>
+    <a href="#" class="nav-link active" data-screen="home" onclick="route('home'); return false;">HOME</a>
+    <a href="#" class="nav-link" data-screen="about" onclick="route('about'); return false;">ABOUT</a>
+    <a href="#" class="nav-link" data-screen="games" onclick="route('games'); return false;">GAMES</a>
+    <a href="#" class="nav-link" data-screen="contact" onclick="route('contact'); return false;">CONTACT</a>
+    <a href="../index.html">SHOWCASE</a>
     <div class="spacer"></div>
-    <div class="search">
-      <input type="text" placeholder="Type to Search"/>
-      <button class="btn btn-orange">Search</button>
-    </div>
+    <form class="search" onsubmit="handleSearch(event)">
+      <input id="navSearch" type="text" placeholder="Search games, about, contact..."/>
+      <button class="btn btn-orange" type="submit">Search</button>
+    </form>
   </nav>
 
   <!-- ===== HOME (HERO + LOGIN) ===== -->
@@ -132,8 +135,9 @@
           <div class="label">Password</div>
           <input id="loginPass" class="input" type="password" placeholder="Enter Password Here"/>
         </div>
-        <div class="actions">
-          <button class="btn btn-orange" style="width:100%" onclick="doLogin(event)">Login</button>
+        <div class="actions" style="display:flex;gap:10px">
+          <button class="btn btn-orange" style="flex:1" onclick="doLogin(event)">Login</button>
+          <button class="btn" type="button" onclick="fillDemoLogin()" title="Quick demo sign in">Demo Fill</button>
         </div>
         <p class="muted" style="margin-top:10px">Don't have an account? <a href="#" class="link" onclick="openRegister()">Sign up here</a></p>
         <div class="muted" style="margin-top:10px">Log in with</div>
@@ -219,13 +223,14 @@
   <main id="games" class="screen">
     <section>
       <h2 class="title" style="font-size:40px">Games we <span class="accent">Offer</span></h2>
+      <p class="muted" style="margin-top:8px">Click any sport below to register directly for that team.</p>
       <div class="grid-3" style="margin-top:16px">
-        <div class="tile">Football</div>
-        <div class="tile">Cricket</div>
-        <div class="tile">Volleyball</div>
-        <div class="tile">Kabaddi</div>
-        <div class="tile">Badminton</div>
-        <div class="tile">Basketball</div>
+        <div class="tile game-card" onclick="registerForGame('Football')"><h3>Football</h3><p class="muted" style="margin-top:6px">Click to register</p></div>
+        <div class="tile game-card" onclick="registerForGame('Cricket')"><h3>Cricket</h3><p class="muted" style="margin-top:6px">Click to register</p></div>
+        <div class="tile game-card" onclick="registerForGame('Volleyball')"><h3>Volleyball</h3><p class="muted" style="margin-top:6px">Click to register</p></div>
+        <div class="tile game-card" onclick="registerForGame('Kabaddi')"><h3>Kabaddi</h3><p class="muted" style="margin-top:6px">Click to register</p></div>
+        <div class="tile game-card" onclick="registerForGame('Badminton')"><h3>Badminton</h3><p class="muted" style="margin-top:6px">Click to register</p></div>
+        <div class="tile game-card" onclick="registerForGame('Basketball')"><h3>Basketball</h3><p class="muted" style="margin-top:6px">Click to register</p></div>
       </div>
     </section>
   </main>
@@ -240,13 +245,56 @@
 
   <script>
     const screens = ['home','register','profile','about','games','contact'];
+    const supportedGames = ['Football','Cricket','Volleyball','Kabaddi','Badminton','Basketball'];
+
     function route(name){
       screens.forEach(id=>document.getElementById(id).classList.remove('active'));
       document.getElementById(name).classList.add('active');
+      document.querySelectorAll('.nav-link').forEach(link=>{
+        link.classList.toggle('active', link.dataset.screen===name);
+      });
       window.scrollTo({top:0,behavior:'smooth'});
     }
 
     function openRegister(){ route('register'); }
+
+    function registerForGame(game){
+      route('register');
+      const select = document.querySelector('#regForm select[name="game"]');
+      if(select) select.value = game;
+      toast('Selected ' + game + ' — complete your registration!');
+    }
+
+    function handleSearch(e){
+      e.preventDefault();
+      const q = document.getElementById('navSearch').value.trim().toLowerCase();
+      if(!q){ toast('Enter a sport or page name (e.g. Football, Register)'); return; }
+      const gameMatch = supportedGames.find(g => g.toLowerCase().includes(q));
+      if(gameMatch){
+        route('games');
+        toast('Found ' + gameMatch + ' in PTU Sports!');
+        return;
+      }
+      const screenMatch = screens.find(s => s.includes(q));
+      if(screenMatch){
+        route(screenMatch);
+        return;
+      }
+      toast('No match for "' + q + '". Try Football, Cricket, About, or Contact.');
+    }
+
+    function fillDemoLogin(){
+      const demoEmail = 'athlete@ptu.ac.in';
+      const demoPass = 'ptu12345';
+      const users = JSON.parse(localStorage.getItem('ptu_users')||'[]');
+      if(!users.some(u=>u.email===demoEmail)){
+        users.push({name:'Sachin Yadav', email:demoEmail, password:demoPass, dept:'CSE', game:'Football'});
+        localStorage.setItem('ptu_users', JSON.stringify(users));
+      }
+      document.getElementById('loginEmail').value = demoEmail;
+      document.getElementById('loginPass').value = demoPass;
+      toast('Demo athlete credentials filled — click Login!');
+    }
 
     function toast(msg){
       const t = document.getElementById('toast');

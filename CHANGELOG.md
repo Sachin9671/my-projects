@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-15
+
+### Added
+- Unified Showcase Portal (`src/index.html`) deployed at the GitHub Pages root (`_site/index.html`) with live stack filters.
+- Root `package.json` with workspace scripts (`test`, `serve`, `dev:bus-go`, `build:bus-go`, `preview:bus-go`).
+- Custom SVG documentation banners (`docs/images/hero-banner.svg`, `docs/images/docs-banner.svg`, `docs/images/showcase-preview.svg`).
+- Expanded repository tests verifying Showcase Hub links, router basename configuration, and safe calculator parsing.
+
+### Changed
+- Redesigned `README.md` and `docs/README.md` with visual showcase preview, Mermaid CI/Pages diagram, and clean UTF-8 formatting.
+- Upgraded all four static apps (`calculator`, `netflix-login`, `nio-ai`, `sports-club`) with keyboard support, safe math parsing, inline feedback, responsive particle canvas, and interactive search/demo helpers.
+
+### Fixed
+- Configured `BrowserRouter` in `src/bus-go/src/App.jsx` with `basename={import.meta.env.BASE_URL}` so GitHub Pages subpath hosting routes cleanly.
+
 ## [2.0.0] - 2026-12-15
 
 ### Added

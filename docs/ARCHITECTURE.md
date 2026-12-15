@@ -24,6 +24,7 @@ docs/
   PROJECTS.md
   README.md
 src/
+  index.html
   bus-go/
   calculator/
   netflix-login/
@@ -37,6 +38,7 @@ CHANGELOG.md
 CODE_OF_CONDUCT.md
 CONTRIBUTING.md
 LICENSE
+package.json
 README.md
 ```
 
@@ -47,7 +49,7 @@ README.md
 `bus-go` is a single-page application built with React 18, React Router DOM 6, Tailwind CSS, and Framer Motion.
 
 - `src/bus-go/index.html` — Vite HTML entry loading `/src/main.jsx`.
-- `src/bus-go/src/App.jsx` — Client-side routing (`BrowserRouter`), protected routes, and shared layout (`Navbar`, `Footer`, `ToastContainer`).
+- `src/bus-go/src/App.jsx` — Client-side routing (`BrowserRouter` configured with `basename={import.meta.env.BASE_URL}` for subpath Pages deployment), protected routes, and shared layout (`Navbar`, `Footer`, `ToastContainer`).
 - `src/bus-go/src/context/AppContext.jsx` — Application state for users, buses, routes, bookings, offers, notifications, and theme persistence via `localStorage`.
 - `src/bus-go/src/data/index.js` — Generated fleet data (`INITIAL_BUSES`), 165+ regional routes (`INITIAL_ROUTES`), offers (`OFFERS`), meals, FAQs, and sample bookings.
 - `src/bus-go/src/components/` — Modular UI grouped by domain: `booking/`, `bus/`, `layout/`, `map/`, `seat/`, `ticket/`, and `ui/`.
@@ -57,6 +59,6 @@ README.md
 
 > Note: Prebuilt `assets/` bundles are intentionally excluded from source control and generated on demand via `npm run build`.
 
-### 2. Static Single-File Web Apps (`src/calculator`, `src/netflix-login`, `src/nio-ai`, `src/sports-club`)
+### 2. Showcase Hub (`src/index.html`) & Static Single-File Web Apps
 
-Each of these four projects is self-contained inside its own `index.html` with embedded CSS and vanilla JavaScript, requiring zero build tooling to open in a browser.
+`src/index.html` serves as the unified Showcase Portal linking all five projects with technology filters. Each of the four static apps (`src/calculator`, `src/netflix-login`, `src/nio-ai`, `src/sports-club`) is self-contained inside its own `index.html` with embedded CSS and vanilla JavaScript, requiring zero build tooling to open in a browser.

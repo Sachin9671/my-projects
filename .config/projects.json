@@ -1,13 +1,17 @@
 {
   "repository": "Sachin9671/my-projects",
+  "showcaseUrl": "https://sachin9671.github.io/my-projects/",
   "projects": [
     {
       "name": "BusGo",
       "slug": "bus-go",
       "path": "src/bus-go",
       "type": "vite-react",
+      "category": "React + Vite",
+      "featured": true,
       "entry": "src/bus-go/index.html",
       "demoUrl": "https://sachin9671.github.io/my-projects/bus-go/",
+      "tagline": "Intercity bus booking SPA with 165+ routes, berth seat map, UPI flow & QR e-tickets.",
       "techStack": ["React 18", "Vite", "Tailwind CSS", "Framer Motion"]
     },
     {
@@ -15,36 +19,48 @@
       "slug": "sports-club",
       "path": "src/sports-club",
       "type": "static-html",
+      "category": "Vanilla JS",
+      "featured": false,
       "entry": "src/sports-club/index.html",
       "demoUrl": "https://sachin9671.github.io/my-projects/sports-club/",
+      "tagline": "IKGPTU campus athlete registration, login, search & profile management portal.",
       "techStack": ["HTML5", "CSS3", "JavaScript", "localStorage"]
-    },
-    {
-      "name": "Netflix Login Page",
-      "slug": "netflix-login",
-      "path": "src/netflix-login",
-      "type": "static-html",
-      "entry": "src/netflix-login/index.html",
-      "demoUrl": "https://sachin9671.github.io/my-projects/netflix-login/",
-      "techStack": ["HTML5", "CSS3"]
-    },
-    {
-      "name": "Calculator",
-      "slug": "calculator",
-      "path": "src/calculator",
-      "type": "static-html",
-      "entry": "src/calculator/index.html",
-      "demoUrl": "https://sachin9671.github.io/my-projects/calculator/",
-      "techStack": ["HTML5", "CSS3", "JavaScript"]
     },
     {
       "name": "Nio - AI Assistant",
       "slug": "nio-ai",
       "path": "src/nio-ai",
       "type": "static-html",
+      "category": "Vanilla JS",
+      "featured": false,
       "entry": "src/nio-ai/index.html",
       "demoUrl": "https://sachin9671.github.io/my-projects/nio-ai/",
+      "tagline": "Interactive Canvas particle chat interface with optional Flask API & offline demo engine.",
       "techStack": ["HTML5", "CSS3", "JavaScript", "Canvas"]
+    },
+    {
+      "name": "Netflix Login Page",
+      "slug": "netflix-login",
+      "path": "src/netflix-login",
+      "type": "static-html",
+      "category": "HTML / CSS",
+      "featured": false,
+      "entry": "src/netflix-login/index.html",
+      "demoUrl": "https://sachin9671.github.io/my-projects/netflix-login/",
+      "tagline": "Dark-mode streaming sign-in and registration UI with password toggle & inline feedback.",
+      "techStack": ["HTML5", "CSS3", "JavaScript"]
+    },
+    {
+      "name": "Calculator",
+      "slug": "calculator",
+      "path": "src/calculator",
+      "type": "static-html",
+      "category": "Vanilla JS",
+      "featured": false,
+      "entry": "src/calculator/index.html",
+      "demoUrl": "https://sachin9671.github.io/my-projects/calculator/",
+      "tagline": "Keyboard-enabled dark glassmorphism calculator powered by a safe expression parser.",
+      "techStack": ["HTML5", "CSS3", "JavaScript"]
     }
   ]
 }

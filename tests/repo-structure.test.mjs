@@ -59,3 +59,44 @@ test('bus-go does not keep a prebuilt assets folder and uses Vite src entry', ()
   assert.equal(indexHtml.includes('./assets/'), false, 'bus-go/index.html must not reference ./assets/');
   assert.equal(indexHtml.includes('/src/main.jsx'), true, 'bus-go/index.html must reference /src/main.jsx');
 });
+
+test('showcase portal, projects manifest, and static app invariants are valid', () => {
+  const projects = ['bus-go', 'calculator', 'netflix-login', 'nio-ai', 'sports-club'];
+
+  const rootPkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
+  assert.equal(typeof rootPkg.scripts?.test, 'string', 'Root package.json must define a test script');
+
+  const showcaseHtml = fs.readFileSync(path.join(ROOT, 'src', 'index.html'), 'utf8');
+  for (const project of projects) {
+    assert.equal(
+      showcaseHtml.includes(`./${project}/`),
+      true,
+      `Showcase portal src/index.html must link to ./${project}/`
+    );
+  }
+
+  const manifest = JSON.parse(
+    fs.readFileSync(path.join(ROOT, '.config', 'projects.json'), 'utf8')
+  );
+  assert.equal(Array.isArray(manifest.projects), true, '.config/projects.json must have projects array');
+  const slugs = new Set(manifest.projects.map((p) => p.slug));
+  for (const project of projects) {
+    assert.equal(slugs.has(project), true, `.config/projects.json missing slug: ${project}`);
+  }
+
+  const busGoApp = fs.readFileSync(path.join(ROOT, 'src', 'bus-go', 'src', 'App.jsx'), 'utf8');
+  assert.equal(
+    busGoApp.includes('basename={import.meta.env.BASE_URL}'),
+    true,
+    'BusGo BrowserRouter must use basename={import.meta.env.BASE_URL} for Pages subpath support'
+  );
+
+  const calcHtml = fs.readFileSync(path.join(ROOT, 'src', 'calculator', 'index.html'), 'utf8');
+  assert.equal(calcHtml.includes('eval('), false, 'Calculator must not use unsafe eval()');
+
+  const netflixHtml = fs.readFileSync(
+    path.join(ROOT, 'src', 'netflix-login', 'index.html'),
+    'utf8'
+  );
+  assert.equal(netflixHtml.includes('alert('), false, 'Netflix login UI should use inline status, not alert()');
+});

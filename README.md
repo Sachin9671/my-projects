@@ -1,14 +1,17 @@
 <div align="center">
 
-<a href="#projects-at-a-glance">
+<a href="https://sachin9671.github.io/my-projects/">
   <img src="./docs/images/hero-banner.svg" alt="My Projects — Web Applications Collection" width="100%" />
 </a>
 
 <br />
 
-**A curated open-source monorepo of five interactive frontend and full-stack UI web applications built by [Sachin Yadav](https://github.com/Sachin9671).**
+**A curated open-source showcase monorepo of five interactive frontend and full-stack UI web applications built by [Sachin Yadav](https://github.com/Sachin9671).**
 
 <p>
+  <a href="https://sachin9671.github.io/my-projects/">
+    <img src="https://img.shields.io/badge/Launch_Showcase_Hub-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Showcase Hub" />
+  </a>
   <a href="https://github.com/Sachin9671/my-projects/actions/workflows/ci.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/Sachin9671/my-projects/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI" alt="CI Status" />
   </a>
@@ -24,21 +27,33 @@
   <a href="./src/bus-go">
     <img src="https://img.shields.io/badge/Vite-SPA-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   </a>
-  <a href="./src/bus-go">
-    <img src="https://img.shields.io/badge/Tailwind-CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  </a>
 </p>
 
 <p>
+  <a href="#interactive-showcase"><strong>Showcase</strong></a> ·
   <a href="#projects-at-a-glance"><strong>Projects</strong></a> ·
   <a href="#featured-project-busgo"><strong>BusGo Spotlight</strong></a> ·
   <a href="#architecture--automation"><strong>Architecture</strong></a> ·
   <a href="#quick-start"><strong>Quick Start</strong></a> ·
-  <a href="./docs/README.md"><strong>Documentation</strong></a> ·
-  <a href="./CONTRIBUTING.md"><strong>Contributing</strong></a>
+  <a href="./docs/README.md"><strong>Documentation</strong></a>
 </p>
 
 </div>
+
+---
+
+## Interactive Showcase
+
+Experience all five applications from one unified landing portal at **[sachin9671.github.io/my-projects](https://sachin9671.github.io/my-projects/)** (served from [`src/index.html`](./src/index.html) locally and on GitHub Pages):
+
+<div align="center">
+  <a href="https://sachin9671.github.io/my-projects/">
+    <img src="./docs/images/showcase-preview.svg" alt="Visual Bento Preview of BusGo, PTU Sports Club, Nio AI, Netflix Login UI, and Calculator" width="100%" />
+  </a>
+</div>
+
+> [!TIP]
+> Visiting the root URL [`https://sachin9671.github.io/my-projects/`](https://sachin9671.github.io/my-projects/) opens the filterable Showcase Portal with one-click navigation into every project, or run `npm run serve` locally to launch it at `localhost`.
 
 ---
 
@@ -47,13 +62,10 @@
 | # | Project | Stack | Highlights | Source | Live Demo |
 |:-:|:--------|:------|:-----------|:------:|:---------:|
 | 1 | **BusGo** | React 18, Vite, Tailwind CSS, Framer Motion | Bus booking SPA with 165+ routes, berth selector, UPI modal & QR e-tickets | [`src/bus-go/`](./src/bus-go) | [![Live](https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square)](https://sachin9671.github.io/my-projects/bus-go/) |
-| 2 | **PTU Sports Club** | HTML5, CSS3, Vanilla JS, `localStorage` | Multi-screen sports registration, auth & athlete profile portal | [`src/sports-club/`](./src/sports-club) | [![Live](https://img.shields.io/badge/Live_Demo-F97316?style=flat-square)](https://sachin9671.github.io/my-projects/sports-club/) |
-| 3 | **Nio - AI Assistant** | HTML5, CSS3, Canvas, Vanilla JS | Particle-animated AI chat UI with Flask endpoint & demo fallback | [`src/nio-ai/`](./src/nio-ai) | [![Live](https://img.shields.io/badge/Live_Demo-8B5CF6?style=flat-square)](https://sachin9671.github.io/my-projects/nio-ai/) |
-| 4 | **Netflix Login Page** | HTML5, CSS3 | Responsive dark-mode sign-in UI with clean form styling | [`src/netflix-login/`](./src/netflix-login) | [![Live](https://img.shields.io/badge/Live_Demo-E11D48?style=flat-square)](https://sachin9671.github.io/my-projects/netflix-login/) |
-| 5 | **Calculator** | HTML5, CSS3, Vanilla JS | High-contrast dark keypad calculator with scrollable display | [`src/calculator/`](./src/calculator) | [![Live](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square)](https://sachin9671.github.io/my-projects/calculator/) |
-
-> [!TIP]
-> All five applications are built and published automatically via [GitHub Actions Pages deployment](./.github/workflows/pages.yml) on every push to `main`.
+| 2 | **PTU Sports Club** | HTML5, CSS3, Vanilla JS, `localStorage` | Searchable campus sports portal, clickable sport cards & Demo Fill login | [`src/sports-club/`](./src/sports-club) | [![Live](https://img.shields.io/badge/Live_Demo-F97316?style=flat-square)](https://sachin9671.github.io/my-projects/sports-club/) |
+| 3 | **Nio - AI Assistant** | HTML5, CSS3, Canvas, Vanilla JS | Particle-mesh chat UI, prompt chips, Flask endpoint & offline demo mode | [`src/nio-ai/`](./src/nio-ai) | [![Live](https://img.shields.io/badge/Live_Demo-8B5CF6?style=flat-square)](https://sachin9671.github.io/my-projects/nio-ai/) |
+| 4 | **Netflix Login Page** | HTML5, CSS3, Vanilla JS | Dark streaming Sign In / Create Account UI with password toggle & inline alerts | [`src/netflix-login/`](./src/netflix-login) | [![Live](https://img.shields.io/badge/Live_Demo-E11D48?style=flat-square)](https://sachin9671.github.io/my-projects/netflix-login/) |
+| 5 | **Calculator** | HTML5, CSS3, Vanilla JS | Keyboard-enabled dark glassmorphism calculator with safe tokenizer parser | [`src/calculator/`](./src/calculator) | [![Live](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square)](https://sachin9671.github.io/my-projects/calculator/) |
 
 ---
 
@@ -67,45 +79,45 @@
 | **Seat & Add-On Booking** | Interactive lower/upper berth seat selector, meal add-ons, and extra luggage selection |
 | **Checkout & E-Tickets** | Simulated UPI payment modal, QR-code ticket generation & scanning (`qrcode`, `jsqr`), and WhatsApp/SMS delivery logs |
 | **Live Tracking & Security** | Interactive route map and token-protected family live-tracking links (`liveShareSecurity.js`) |
-| **Portals & State** | Passenger dashboard, offers hub, support assistant, notifications, and admin console persisted via `localStorage` |
+| **Subpath-Aware Routing** | Uses `basename={import.meta.env.BASE_URL}` in `BrowserRouter` so both `/` dev and `/my-projects/bus-go/` Pages deployments route accurately |
 
 ---
 
-## Interactive Mini-Apps
+## Interactive Mini-Apps & Engineering Highlights
 
-Expand any project below for architecture notes and feature details:
+Expand any project below to inspect implementation details:
 
 <details>
 <summary><strong>PTU Sports Club</strong> — <code>src/sports-club/index.html</code> (HTML5 · CSS3 · Vanilla JS)</summary>
 
 - Multi-screen single-page portal (`Home`, `Register`, `Profile`, `About`, `Games`, `Contact`) for IKGPTU Main Campus, Kapurthala.
-- Client-side athlete registration and login persisted in browser `localStorage` (`ptu_users`, `ptu_current`).
-- Responsive dark-mode UI with toast feedback notifications and zero build dependencies.
+- Functional navbar search across sports and portal screens, active navigation highlighting, and clickable sport cards that pre-select that game on registration.
+- Includes a one-click **Demo Fill** helper on login alongside `localStorage` persistence (`ptu_users`, `ptu_current`).
 
 </details>
 
 <details>
 <summary><strong>Nio - AI Assistant</strong> — <code>src/nio-ai/index.html</code> (HTML5 Canvas · CSS3 · Vanilla JS)</summary>
 
-- Futuristic chat UI backed by an interactive HTML5 Canvas particle field.
-- Connects to a local Flask server (`POST http://127.0.0.1:5000/ask`) when running locally.
-- Automatically switches to built-in offline demo replies if the Flask backend is not started.
+- Responsive Canvas particle network with dynamic resize handling and proximity edge lines.
+- Includes starter prompt chips, timestamps, clear-chat controls, and a live connection indicator (`Offline Demo` vs `Flask Connected`).
+- Connects to a local Flask endpoint (`POST http://127.0.0.1:5000/ask`) with a 2-second timeout fallback to built-in offline demo responses.
 
 </details>
 
 <details>
-<summary><strong>Netflix Login Page</strong> — <code>src/netflix-login/index.html</code> (HTML5 · CSS3)</summary>
+<summary><strong>Netflix Login Page</strong> — <code>src/netflix-login/index.html</code> (HTML5 · CSS3 · Vanilla JS)</summary>
 
-- Centered dark sign-in card inspired by Netflix with email/phone and password inputs.
-- Pure HTML5 and CSS3 layout requiring zero external packages or build tools.
+- Dark cinematic backdrop with inline SVG branding (zero external image dependencies).
+- Interactive **Sign In** / **Create Account** tabs, password **Show / Hide** toggle, and non-blocking inline status feedback replacing browser `alert()` dialogs.
 
 </details>
 
 <details>
 <summary><strong>Calculator</strong> — <code>src/calculator/index.html</code> (HTML5 · CSS3 · Vanilla JS)</summary>
 
-- Supports `+`, `-`, `*`, `/`, `%`, decimal calculations, clear (`C`), backspace (`DEL`), and evaluation (`=`).
-- High-contrast dark keypad with live horizontally scrollable output display and error handling.
+- Custom tokenizer and two-pass arithmetic evaluator supporting `+`, `-`, `*`, `/`, `%`, decimals, and unary minus without using `eval()`.
+- Full keyboard support (`0-9`, operators, `.`, `Enter`, `Backspace`, `Escape`/`C`), expression history line, and division-by-zero error guards.
 
 </details>
 
@@ -115,12 +127,13 @@ Expand any project below for architecture notes and feature details:
 
 ```mermaid
 flowchart LR
-  subgraph SRC ["src/ (5 Web Applications)"]
+  subgraph SRC ["src/ (Unified Showcase + 5 Apps)"]
+    HUB["src/index.html\nShowcase Hub"]
     BG["bus-go\nReact 18 + Vite"]
     SC["sports-club\nStatic SPA"]
     NA["nio-ai\nCanvas + Chat UI"]
     NF["netflix-login\nHTML5 + CSS3"]
-    CA["calculator\nVanilla JS"]
+    CA["calculator\nSafe Math Parser"]
   end
 
   subgraph CI ["GitHub Actions (.github/workflows/)"]
@@ -140,28 +153,35 @@ flowchart LR
 ├── .config/
 │   ├── .editorconfig            # UTF-8, LF line endings, 2-space indentation
 │   ├── .prettierrc.json         # Shared Prettier formatting rules
-│   └── projects.json            # Registry of all 5 projects & live demo URLs
+│   └── projects.json            # Machine-readable registry of all 5 apps & showcase URL
 ├── .github/
 │   ├── ISSUE_TEMPLATE/          # Bug report & feature request forms
 │   ├── PULL_REQUEST_TEMPLATE.md # PR review checklist
 │   └── workflows/
 │       ├── ci.yml               # Structure/UTF-8 tests + BusGo production build
-│       └── pages.yml            # Multi-project GitHub Pages deployment
+│       └── pages.yml            # Multi-project + Showcase Portal GitHub Pages deploy
 ├── docs/
-│   ├── images/                  # SVG banners used in repository documentation
+│   ├── images/                  # Custom SVG hero and Bento showcase assets
 │   ├── README.md                # Documentation hub
 │   ├── ARCHITECTURE.md          # Directory & internal module overview
 │   ├── PROJECTS.md              # Detailed per-project guide
 │   └── DEPLOYMENT.md            # Local run & CI/CD deployment guide
-├── src/                         # All 5 project directories
+├── src/
+│   ├── index.html               # Unified Showcase Portal landing page
+│   ├── bus-go/                  # React 18 + Vite booking SPA
+│   ├── calculator/              # Keyboard-ready safe arithmetic calculator
+│   ├── netflix-login/           # Dark-mode Sign In / Sign Up UI
+│   ├── nio-ai/                  # Canvas particle AI chat interface
+│   └── sports-club/             # IKGPTU Sports Club SPA
 ├── tests/
-│   ├── repo-structure.test.mjs  # Enforces folder layout & Vite entry invariants
+│   ├── repo-structure.test.mjs  # Enforces layout, Showcase Hub, router basename & safety checks
 │   └── utf8-and-busgo.test.mjs  # Enforces clean UTF-8 (no BOM/mojibake) & Rs. formatting
 ├── .gitignore
 ├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
+├── package.json                 # Root workspace scripts (test, serve, dev:bus-go, build:bus-go)
 └── README.md
 ```
 
@@ -178,45 +198,32 @@ git clone https://github.com/Sachin9671/my-projects.git
 cd my-projects
 ```
 
-### 2. Run BusGo (`src/bus-go`)
+### 2. Run automated validation tests
 
 Requires **Node.js 18+** (CI validates on Node.js 20):
 
 ```bash
-cd src/bus-go
-npm install
-npm run dev
+npm test
 ```
 
-<details>
-<summary>Production build & preview commands for BusGo</summary>
+### 3. Launch the Showcase Portal & static projects
 
 ```bash
-cd src/bus-go
-npm run build
-npm run preview
+npm run serve
+# or open src/index.html or any src/<project>/index.html directly
 ```
 
-</details>
-
-### 3. Run the Static Projects (`sports-club`, `nio-ai`, `netflix-login`, `calculator`)
-
-Open any `src/<project>/index.html` directly in a browser, or serve `src/` locally:
+### 4. Run or build BusGo (`src/bus-go`)
 
 ```bash
-npx serve src
-# or
-python -m http.server 8000 --directory src
+cd src/bus-go && npm install && cd ../..
+npm run dev:bus-go
+# Production bundle:
+npm run build:bus-go
 ```
 
 > [!NOTE]
-> `src/nio-ai/` works immediately in offline demo mode; if you run your own Flask backend on `http://127.0.0.1:5000/ask`, it will automatically route prompts there.
-
-### 4. Run Automated Validation Tests
-
-```bash
-node --test tests/*.test.mjs
-```
+> `src/nio-ai/` works immediately in **Offline Demo** mode; running your own Flask backend on `http://127.0.0.1:5000/ask` automatically switches it to **Flask Connected**.
 
 ---
 
@@ -229,7 +236,7 @@ node --test tests/*.test.mjs
 | [Projects Guide](./docs/PROJECTS.md) | Feature list and stack details for every app in `src/` |
 | [Deployment Guide](./docs/DEPLOYMENT.md) | Vite build configuration and GitHub Pages workflow details |
 | [Contributing Guide](./CONTRIBUTING.md) | Branch naming, coding standards, UTF-8 rules, and PR workflow |
-| [Changelog](./CHANGELOG.md) | Versioned history (`v1.0.0` to `v2.0.0`) |
+| [Changelog](./CHANGELOG.md) | Versioned release history (`v1.0.0` to `v2.1.0`) |
 | [Code of Conduct](./CODE_OF_CONDUCT.md) | Community standards for contributors |
 | [MIT License](./LICENSE) | Open-source licensing terms |
 
