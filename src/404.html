@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found — My Projects Showcase</title>
+  <script>
+    (function () {
+      var path = window.location.pathname;
+      if (path.indexOf('/my-projects/bus-go/') === 0) {
+        try {
+          sessionStorage.setItem(
+            'busgo_spa_redirect',
+            path + window.location.search + window.location.hash
+          );
+          window.location.replace('/my-projects/bus-go/');
+        } catch (e) {}
+      }
+    })();
+  </script>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #070b14;
+      color: #f1f5f9;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      padding: 24px;
+    }
+    .card {
+      max-width: 520px;
+      width: 100%;
+      background: #0e1526;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 18px;
+      padding: 32px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 28px;
+      margin: 0 0 10px;
+    }
+    p {
+      color: #94a3b8;
+      margin: 0 0 22px;
+      line-height: 1.6;
+    }
+    .links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    a {
+      text-decoration: none;
+      color: #e2e8f0;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    a:hover {
+      background: rgba(56, 189, 248, 0.25);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>404 — Page Not Found</h1>
+    <p>Jump back to the Showcase Hub or open one of the five live applications below:</p>
+    <div class="links">
+      <a href="/my-projects/">Showcase Hub</a>
+      <a href="/my-projects/bus-go/">BusGo</a>
+      <a href="/my-projects/sports-club/">PTU Sports Club</a>
+      <a href="/my-projects/nio-ai/">Nio AI</a>
+      <a href="/my-projects/netflix-login/">Netflix UI</a>
+      <a href="/my-projects/calculator/">Calculator</a>
+    </div>
+  </div>
+</body>
+</html>

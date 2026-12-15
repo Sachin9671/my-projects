@@ -31,4 +31,6 @@ npm run preview
 ## GitHub Actions CI & Pages Deployment
 
 - **CI (`.github/workflows/ci.yml`)**: Runs repository structure and UTF-8 encoding tests (`node --test tests/*.test.mjs`) and verifies that `src/bus-go` builds cleanly on every push and pull request to `main`.
-- **Pages (`.github/workflows/pages.yml`)**: Builds `src/bus-go` with `--base=/my-projects/bus-go/`, copies `src/index.html` as the root Showcase Portal (`_site/index.html`), stages all 5 projects, and deploys the static bundle to GitHub Pages without committing `assets/` or `dist/` into the repository.
+- **Pages (`.github/workflows/pages.yml`)**: Builds `src/bus-go` with `--base=/my-projects/bus-go/`, copies `src/index.html` and `src/404.html` to `_site/`, stages all 5 projects, and deploys the static bundle to GitHub Pages without committing `assets/` or `dist/` into the repository.
+
+> **Important GitHub Settings Requirement:** In **Settings -> Pages -> Build and deployment -> Source**, select **GitHub Actions** (not *Deploy from a branch*), otherwise GitHub's branch Jekyll build will overwrite `_site/` and serve `README.md` with 404s on `/bus-go/` and the other app routes.

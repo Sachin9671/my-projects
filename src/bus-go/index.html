@@ -14,6 +14,11 @@
     <script>
       (function () {
         try {
+          var redirect = sessionStorage.getItem('busgo_spa_redirect');
+          if (redirect) {
+            sessionStorage.removeItem('busgo_spa_redirect');
+            window.history.replaceState(null, '', redirect);
+          }
           var stored = localStorage.getItem('busgo_theme');
           var theme = stored ? JSON.parse(stored) : 'light';
           if (theme === 'dark') {

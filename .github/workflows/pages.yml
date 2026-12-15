@@ -40,6 +40,7 @@ jobs:
         run: |
           mkdir -p _site
           cp src/index.html _site/index.html
+          cp src/404.html _site/404.html
           cp -r src/calculator _site/calculator
           cp -r src/netflix-login _site/netflix-login
           cp -r src/nio-ai _site/nio-ai

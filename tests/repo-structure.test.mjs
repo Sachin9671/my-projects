@@ -91,6 +91,19 @@ test('showcase portal, projects manifest, and static app invariants are valid', 
     'BusGo BrowserRouter must use basename={import.meta.env.BASE_URL} for Pages subpath support'
   );
 
+  const busGoData = fs.readFileSync(path.join(ROOT, 'src', 'bus-go', 'src', 'data', 'index.js'), 'utf8');
+  assert.equal(
+    busGoData.includes("'/images/meals/"),
+    false,
+    'BusGo meal images must use BASE_URL instead of root-relative /images/meals/ paths'
+  );
+
+  assert.equal(
+    fs.existsSync(path.join(ROOT, 'src', '404.html')),
+    true,
+    'Missing src/404.html for GitHub Pages SPA redirect fallback'
+  );
+
   const calcHtml = fs.readFileSync(path.join(ROOT, 'src', 'calculator', 'index.html'), 'utf8');
   assert.equal(calcHtml.includes('eval('), false, 'Calculator must not use unsafe eval()');
 
