@@ -59,13 +59,13 @@ Experience all five applications from one unified landing portal at **[sachin967
 
 ## Projects at a Glance
 
-| # | Project | Stack | Highlights | Source | Live Demo |
-|:-:|:--------|:------|:-----------|:------:|:---------:|
-| 1 | **BusGo** | React 18, Vite, Tailwind CSS, Framer Motion | Bus booking SPA with 165+ routes, berth selector, UPI modal & QR e-tickets | [`src/bus-go/`](./src/bus-go) | [![Live](https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square)](https://sachin9671.github.io/my-projects/bus-go/) |
-| 2 | **PTU Sports Club** | HTML5, CSS3, Vanilla JS, `localStorage` | Searchable campus sports portal, clickable sport cards & Demo Fill login | [`src/sports-club/`](./src/sports-club) | [![Live](https://img.shields.io/badge/Live_Demo-F97316?style=flat-square)](https://sachin9671.github.io/my-projects/sports-club/) |
-| 3 | **Nio - AI Assistant** | HTML5, CSS3, Canvas, Vanilla JS | Particle-mesh chat UI, prompt chips, Flask endpoint & offline demo mode | [`src/nio-ai/`](./src/nio-ai) | [![Live](https://img.shields.io/badge/Live_Demo-8B5CF6?style=flat-square)](https://sachin9671.github.io/my-projects/nio-ai/) |
-| 4 | **Netflix Login Page** | HTML5, CSS3, Vanilla JS | Dark streaming Sign In / Create Account UI with password toggle & inline alerts | [`src/netflix-login/`](./src/netflix-login) | [![Live](https://img.shields.io/badge/Live_Demo-E11D48?style=flat-square)](https://sachin9671.github.io/my-projects/netflix-login/) |
-| 5 | **Calculator** | HTML5, CSS3, Vanilla JS | Keyboard-enabled dark glassmorphism calculator with safe tokenizer parser | [`src/calculator/`](./src/calculator) | [![Live](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square)](https://sachin9671.github.io/my-projects/calculator/) |
+| # | Project | Stack | Highlights | Live Demo |
+|:-:|:--------|:------|:-----------|:---------:|
+| 1 | **BusGo** | React 18, Vite, Tailwind CSS, Framer Motion | Bus booking SPA with 165+ routes, berth selector, UPI modal & QR e-tickets | [![Live Demo](https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square)](./src/bus-go/) |
+| 2 | **PTU Sports Club** | HTML5, CSS3, Vanilla JS, `localStorage` | Searchable campus sports portal, clickable sport cards & Demo Fill login | [![Live Demo](https://img.shields.io/badge/Live_Demo-F97316?style=flat-square)](./src/sports-club/) |
+| 3 | **Nio - AI Assistant** | HTML5, CSS3, Canvas, Vanilla JS | Particle-mesh chat UI, prompt chips, Flask endpoint & offline demo mode | [![Live Demo](https://img.shields.io/badge/Live_Demo-8B5CF6?style=flat-square)](./src/nio-ai/) |
+| 4 | **Netflix Login Page** | HTML5, CSS3, Vanilla JS | Dark streaming Sign In / Create Account UI with password toggle & inline alerts | [![Live Demo](https://img.shields.io/badge/Live_Demo-E11D48?style=flat-square)](./src/netflix-login/) |
+| 5 | **Calculator** | HTML5, CSS3, Vanilla JS | Keyboard-enabled dark glassmorphism calculator with safe tokenizer parser | [![Live Demo](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square)](./src/calculator/) |
 
 ---
 
