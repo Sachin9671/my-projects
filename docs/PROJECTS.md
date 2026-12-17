@@ -34,7 +34,7 @@ npm run dev
 
 ## 2. PTU Sports Club (`src/sports-club/`)
 
-Registration, login, and athlete profile portal for IKGPTU Sports Club (`src/sports-club/index.html`).
+Registration, login, and athlete profile portal for IKGPTU Sports Club (`src/sports-club/` — `index.html`, `styles.css`, `app.js`, `Run_PTU_Sports_Club.bat`).
 
 ### Key Features
 - Multi-screen SPA navigation (`Home`, `Register`, `Profile`, `About`, `Games`, `Contact`) with active link highlight
@@ -46,7 +46,7 @@ Registration, login, and athlete profile portal for IKGPTU Sports Club (`src/spo
 
 ## 3. Netflix Login Page (`src/netflix-login/`)
 
-A responsive dark-mode sign-in UI inspired by Netflix (`src/netflix-login/index.html`).
+A responsive dark-mode sign-in UI inspired by Netflix (`src/netflix-login/` — `index.html`, `styles.css`, `app.js`, `Run_Netflix_Login.bat`).
 
 ### Key Features
 - Cinematic dark sign-in card with inline SVG logo (zero external image dependencies)
@@ -56,7 +56,7 @@ A responsive dark-mode sign-in UI inspired by Netflix (`src/netflix-login/index.
 
 ## 4. Calculator (`src/calculator/`)
 
-An interactive arithmetic calculator (`src/calculator/index.html`).
+An interactive arithmetic calculator (`src/calculator/` — `index.html`, `styles.css`, `app.js`, `Run_Calculator.bat`).
 
 ### Key Features
 - Supports `+`, `-`, `*`, `/`, `%`, decimals, unary minus, clear (`C`), delete (`DEL`), and equals (`=`)
@@ -67,9 +67,9 @@ An interactive arithmetic calculator (`src/calculator/index.html`).
 
 ## 5. Nio - AI Assistant (`src/nio-ai/`)
 
-A futuristic AI chat interface with an animated HTML5 Canvas particle background (`src/nio-ai/index.html`).
+A futuristic AI chat interface with an animated HTML5 Canvas particle background (`src/nio-ai/` — `index.html`, `styles.css`, `app.js`, `app.py`, `requirements.txt`, `Run_Nio_AI.bat`).
 
 ### Key Features
 - Responsive Canvas particle-mesh animation with dynamic resize handling
 - Starter prompt chips, clear-chat controls, message timestamps, and live mode pill (`Offline Demo` / `Flask Connected`)
-- Connects to a local Flask endpoint (`http://127.0.0.1:5000/ask`) when available, with built-in offline demo responses when the backend is not running
+- Includes `app.py` (`http://127.0.0.1:5000/ask`) supporting `OPENAI_API_KEY` or built-in local replies, with automatic offline demo mode when Flask is not running

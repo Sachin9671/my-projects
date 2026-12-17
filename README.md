@@ -88,7 +88,7 @@ Experience all five applications from one unified landing portal at **[sachin967
 Expand any project below to inspect implementation details:
 
 <details>
-<summary><strong>PTU Sports Club</strong> — <code>src/sports-club/index.html</code> (HTML5 · CSS3 · Vanilla JS)</summary>
+<summary><strong>PTU Sports Club</strong> — <code>src/sports-club/</code> (<code>index.html</code> · <code>styles.css</code> · <code>app.js</code> · <code>Run_PTU_Sports_Club.bat</code>)</summary>
 
 - Multi-screen single-page portal (`Home`, `Register`, `Profile`, `About`, `Games`, `Contact`) for IKGPTU Main Campus, Kapurthala.
 - Functional navbar search across sports and portal screens, active navigation highlighting, and clickable sport cards that pre-select that game on registration.
@@ -97,16 +97,16 @@ Expand any project below to inspect implementation details:
 </details>
 
 <details>
-<summary><strong>Nio - AI Assistant</strong> — <code>src/nio-ai/index.html</code> (HTML5 Canvas · CSS3 · Vanilla JS)</summary>
+<summary><strong>Nio - AI Assistant</strong> — <code>src/nio-ai/</code> (<code>index.html</code> · <code>styles.css</code> · <code>app.js</code> · <code>app.py</code> · <code>requirements.txt</code>)</summary>
 
 - Responsive Canvas particle network with dynamic resize handling and proximity edge lines.
 - Includes starter prompt chips, timestamps, clear-chat controls, and a live connection indicator (`Offline Demo` vs `Flask Connected`).
-- Connects to a local Flask endpoint (`POST http://127.0.0.1:5000/ask`) with a 2-second timeout fallback to built-in offline demo responses.
+- Includes a ready-to-run Flask API (`app.py`, `POST http://127.0.0.1:5000/ask`) supporting `OPENAI_API_KEY` or local smart replies, plus a 2-second offline demo fallback.
 
 </details>
 
 <details>
-<summary><strong>Netflix Login Page</strong> — <code>src/netflix-login/index.html</code> (HTML5 · CSS3 · Vanilla JS)</summary>
+<summary><strong>Netflix Login Page</strong> — <code>src/netflix-login/</code> (<code>index.html</code> · <code>styles.css</code> · <code>app.js</code> · <code>Run_Netflix_Login.bat</code>)</summary>
 
 - Dark cinematic backdrop with inline SVG branding (zero external image dependencies).
 - Interactive **Sign In** / **Create Account** tabs, password **Show / Hide** toggle, and non-blocking inline status feedback replacing browser `alert()` dialogs.
@@ -114,7 +114,7 @@ Expand any project below to inspect implementation details:
 </details>
 
 <details>
-<summary><strong>Calculator</strong> — <code>src/calculator/index.html</code> (HTML5 · CSS3 · Vanilla JS)</summary>
+<summary><strong>Calculator</strong> — <code>src/calculator/</code> (<code>index.html</code> · <code>styles.css</code> · <code>app.js</code> · <code>Run_Calculator.bat</code>)</summary>
 
 - Custom tokenizer and two-pass arithmetic evaluator supporting `+`, `-`, `*`, `/`, `%`, decimals, and unary minus without using `eval()`.
 - Full keyboard support (`0-9`, operators, `.`, `Enter`, `Backspace`, `Escape`/`C`), expression history line, and division-by-zero error guards.
@@ -168,11 +168,11 @@ flowchart LR
 │   └── DEPLOYMENT.md            # Local run & CI/CD deployment guide
 ├── src/
 │   ├── index.html               # Unified Showcase Portal landing page
-│   ├── bus-go/                  # React 18 + Vite booking SPA
-│   ├── calculator/              # Keyboard-ready safe arithmetic calculator
-│   ├── netflix-login/           # Dark-mode Sign In / Sign Up UI
-│   ├── nio-ai/                  # Canvas particle AI chat interface
-│   └── sports-club/             # IKGPTU Sports Club SPA
+│   ├── bus-go/                  # React 18 + Vite booking SPA (Tailwind, PostCSS, public/, .bat)
+│   ├── calculator/              # Keyboard-ready safe arithmetic calculator (HTML/CSS/JS + .bat)
+│   ├── netflix-login/           # Dark-mode Sign In / Sign Up UI (HTML/CSS/JS + .bat)
+│   ├── nio-ai/                  # Canvas particle AI chat + Flask API (app.py, requirements.txt)
+│   └── sports-club/             # IKGPTU Sports Club SPA (HTML/CSS/JS + .bat)
 ├── tests/
 │   ├── repo-structure.test.mjs  # Enforces layout, Showcase Hub, router basename & safety checks
 │   └── utf8-and-busgo.test.mjs  # Enforces clean UTF-8 (no BOM/mojibake) & Rs. formatting
