@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - Unified Showcase Portal (`src/index.html`) deployed at the GitHub Pages root (`_site/index.html`) with live stack filters.
+- Missing BusGo Tailwind/PostCSS configuration (`tailwind.config.js`, `postcss.config.js`), `package-lock.json`, Windows launchers (`Run_BusGo.bat`, `Install_And_Run.bat`), and Vite `public/` assets (`bus-icon.svg`, `images/meals/`).
+- Full modular source files (`index.html`, `styles.css`, `app.js`, `README.md`, `Run_*.bat`, plus `app.py` and `requirements.txt` for `nio-ai`) across all four static apps.
 - Root `package.json` with workspace scripts (`test`, `serve`, `dev:bus-go`, `build:bus-go`, `preview:bus-go`).
 - Custom SVG documentation banners (`docs/images/hero-banner.svg`, `docs/images/docs-banner.svg`, `docs/images/showcase-preview.svg`).
 - Expanded repository tests verifying Showcase Hub links, router basename configuration, and safe calculator parsing.

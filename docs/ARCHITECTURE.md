@@ -55,10 +55,11 @@ README.md
 - `src/bus-go/src/components/` — Modular UI grouped by domain: `booking/`, `bus/`, `layout/`, `map/`, `seat/`, `ticket/`, and `ui/`.
 - `src/bus-go/src/pages/` — Route views (`Home`, `Search`, `RoutesDirectory`, `BusDetail`, `Booking`, `Ticket`, `Dashboard`, `Admin`, `Offers`, `Support`, `Notifications`, `Auth`, `LiveTrack`).
 - `src/bus-go/src/utils/` — Currency formatting (`Rs.`), date/time helpers, promo calculation, QR parsing, and live-tracking link security (`liveShareSecurity.js`).
-- `src/bus-go/images/meals/` — Static meal preview images referenced at `/images/meals/*.jpg`.
+- `src/bus-go/public/images/meals/` and `src/bus-go/public/bus-icon.svg` — Static Vite `public/` assets copied automatically into `dist/` on build.
+- `src/bus-go/tailwind.config.js` & `src/bus-go/postcss.config.js` — Tailwind CSS custom theme (`primary`, `brand`, `darkMode: 'class'`) and PostCSS build configuration.
 
 > Note: Prebuilt `assets/` bundles are intentionally excluded from source control and generated on demand via `npm run build`.
 
 ### 2. Showcase Hub (`src/index.html`) & Static Single-File Web Apps
 
-`src/index.html` serves as the unified Showcase Portal linking all five projects with technology filters. Each of the four static apps (`src/calculator`, `src/netflix-login`, `src/nio-ai`, `src/sports-club`) is self-contained inside its own `index.html` with embedded CSS and vanilla JavaScript, requiring zero build tooling to open in a browser.
+`src/index.html` serves as the unified Showcase Portal linking all five projects with technology filters. Each of the four static apps (`src/calculator`, `src/netflix-login`, `src/nio-ai`, `src/sports-club`) separates HTML (`index.html`), styling (`styles.css`), client logic (`app.js`), documentation (`README.md`), and a Windows launcher script (`Run_*.bat`), with `src/nio-ai/` also including its Flask API (`app.py` and `requirements.txt`).

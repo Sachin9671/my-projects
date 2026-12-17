@@ -91,6 +91,19 @@ test('showcase portal, projects manifest, and static app invariants are valid', 
     'BusGo BrowserRouter must use basename={import.meta.env.BASE_URL} for Pages subpath support'
   );
 
+  for (const requiredBusGoFile of [
+    'tailwind.config.js',
+    'postcss.config.js',
+    path.join('public', 'bus-icon.svg'),
+    path.join('public', 'images', 'meals', 'rajma-chawal.jpg'),
+  ]) {
+    assert.equal(
+      fs.existsSync(path.join(ROOT, 'src', 'bus-go', requiredBusGoFile)),
+      true,
+      `Missing BusGo config/asset: src/bus-go/${requiredBusGoFile}`
+    );
+  }
+
   const busGoData = fs.readFileSync(path.join(ROOT, 'src', 'bus-go', 'src', 'data', 'index.js'), 'utf8');
   assert.equal(
     busGoData.includes("'/images/meals/"),
@@ -104,12 +117,26 @@ test('showcase portal, projects manifest, and static app invariants are valid', 
     'Missing src/404.html for GitHub Pages SPA redirect fallback'
   );
 
-  const calcHtml = fs.readFileSync(path.join(ROOT, 'src', 'calculator', 'index.html'), 'utf8');
-  assert.equal(calcHtml.includes('eval('), false, 'Calculator must not use unsafe eval()');
+  for (const staticProject of ['calculator', 'netflix-login', 'nio-ai', 'sports-club']) {
+    for (const file of ['index.html', 'styles.css', 'app.js', 'README.md']) {
+      assert.equal(
+        fs.existsSync(path.join(ROOT, 'src', staticProject, file)),
+        true,
+        `Missing modular file src/${staticProject}/${file}`
+      );
+    }
+  }
 
-  const netflixHtml = fs.readFileSync(
-    path.join(ROOT, 'src', 'netflix-login', 'index.html'),
-    'utf8'
+  assert.equal(fs.existsSync(path.join(ROOT, 'src', 'nio-ai', 'app.py')), true, 'Missing src/nio-ai/app.py');
+  assert.equal(
+    fs.existsSync(path.join(ROOT, 'src', 'nio-ai', 'requirements.txt')),
+    true,
+    'Missing src/nio-ai/requirements.txt'
   );
-  assert.equal(netflixHtml.includes('alert('), false, 'Netflix login UI should use inline status, not alert()');
+
+  const calcJs = fs.readFileSync(path.join(ROOT, 'src', 'calculator', 'app.js'), 'utf8');
+  assert.equal(calcJs.includes('eval('), false, 'Calculator must not use unsafe eval()');
+
+  const netflixJs = fs.readFileSync(path.join(ROOT, 'src', 'netflix-login', 'app.js'), 'utf8');
+  assert.equal(netflixJs.includes('alert('), false, 'Netflix login UI should use inline status, not alert()');
 });
